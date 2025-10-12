@@ -1,3 +1,3 @@
 {
-    "image": "ghcr.io/srl-labs/containerlab/devcontainer-dind-slim:0.70.1" 
+    "image": "ghcr.io/srl-labs/containerlab/devcontainer-dind-slim:0.71" 
 }
